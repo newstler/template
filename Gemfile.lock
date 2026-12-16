@@ -261,28 +261,28 @@ GEM
       zeitwerk (>= 2.6.18, < 3.0)
     language_server-protocol (3.17.0.5)
     lint_roller (1.1.0)
-    litestream (0.16.1)
+    litestream (0.16.2)
       actionpack (>= 7.0)
       actionview (>= 7.0)
       activejob (>= 7.0)
       activesupport (>= 7.0)
       railties (>= 7.0)
       sqlite3
-    litestream (0.16.1-aarch64-linux)
+    litestream (0.16.2-aarch64-linux)
       actionpack (>= 7.0)
       actionview (>= 7.0)
       activejob (>= 7.0)
       activesupport (>= 7.0)
       railties (>= 7.0)
       sqlite3
-    litestream (0.16.1-arm64-darwin)
+    litestream (0.16.2-arm64-darwin)
       actionpack (>= 7.0)
       actionview (>= 7.0)
       activejob (>= 7.0)
       activesupport (>= 7.0)
       railties (>= 7.0)
       sqlite3
-    litestream (0.16.1-x86_64-linux)
+    litestream (0.16.2-x86_64-linux)
       actionpack (>= 7.0)
       actionview (>= 7.0)
       activejob (>= 7.0)
@@ -713,10 +713,10 @@ CHECKSUMS
   kamal (2.12.0) sha256=c51d1ab085e515470f98d0c0f043637122b5ebf76e8b610cb1fbbed0b7f9b8fa
   language_server-protocol (3.17.0.5) sha256=fd1e39a51a28bf3eec959379985a72e296e9f9acfce46f6a79d31ca8760803cc
   lint_roller (1.1.0) sha256=2c0c845b632a7d172cb849cc90c1bce937a28c5c8ccccb50dfd46a485003cc87
-  litestream (0.16.1) sha256=dd2185915815f879824a55c907065ea3a40c6912af97c282397077238ff28c2c
-  litestream (0.16.1-aarch64-linux) sha256=83dc16c214dbacf7d190aad729b9c3a25d4053259ddf65b7920a94e9224aefc1
-  litestream (0.16.1-arm64-darwin) sha256=46195f88b192e3a95215e6db61e254cbaeac42cb4126498e4bc7b4506a2ddb60
-  litestream (0.16.1-x86_64-linux) sha256=3ae0da983d8eecc0f60045fcb2d61a0296655640422a7265afcb6273b5d780e2
+  litestream (0.16.2) sha256=de632d819e3031c521196ef9f767dab07a753068c361347bfb5592fe3eb44ed7
+  litestream (0.16.2-aarch64-linux) sha256=3484f9b878b1719f746caf17571a090bf3e3d293334ce338335f398b13864ff1
+  litestream (0.16.2-arm64-darwin) sha256=c68c6d66e22c62a23508afc728b5c422560d1a10d83809b6c7e49550b904ec92
+  litestream (0.16.2-x86_64-linux) sha256=5f3e43d76aa483acca517f0809532f66e0fa97a5c85a884aa011a923a4d1d602
   logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
   loofah (2.25.3) sha256=545f14eef0cc2a7de80df560530d593232b7c07e515c5c4e37532d9cb5b0185c
   madmin (2.6.0) sha256=3d4f39182f4a572f3539bcda44fdbd9a78055f85b8ebc8f2d6450d567bcd85d8
