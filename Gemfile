@@ -74,7 +74,7 @@ end
 
 gem "madmin", "~> 2.6"
 
-gem "ruby_llm", "~> 2.2"
+gem "ruby_llm", "~> 2.3"
 
 gem "inline_svg"
 
