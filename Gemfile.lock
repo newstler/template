@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/rails/rails.git
-  revision: 903bb50d2aea9482a1b3c732b74cba87f933a1e9
+  revision: d411375398c6dc8c97fc5726576b820f87762e6e
   branch: main
   specs:
     actioncable (8.2.0.alpha)
@@ -307,7 +307,7 @@ GEM
       net-imap
       net-pop
       net-smtp
-    marcel (2.1.0)
+    marcel (2.2.0)
     matrix (0.4.3)
     maxminddb (0.1.22)
     mime-types (3.7.0)
@@ -724,7 +724,7 @@ CHECKSUMS
   loofah (2.25.3) sha256=545f14eef0cc2a7de80df560530d593232b7c07e515c5c4e37532d9cb5b0185c
   madmin (2.6.0) sha256=3d4f39182f4a572f3539bcda44fdbd9a78055f85b8ebc8f2d6450d567bcd85d8
   mail (2.9.1) sha256=06574eca475253d6c18145dd70af80d0eb970182d55053497c5f4d797ea160e8
-  marcel (2.1.0) sha256=f8b0327111dc7e516331eeefe052e981ce50e2bd826c1042a53cdf047fcc3512
+  marcel (2.2.0) sha256=81ea019b2e23180965c1519b7b171149797d85c12945fac850ab89cc51b2644f
   matrix (0.4.3) sha256=a0d5ab7ddcc1973ff690ab361b67f359acbb16958d1dc072b8b956a286564c5b
   maxminddb (0.1.22) sha256=50933be438fbed9dceabef4163eab41884bd8830d171fdb8f739bee769c4907e
   mime-types (3.7.0) sha256=dcebf61c246f08e15a4de34e386ebe8233791e868564a470c3fe77c00eed5e56
